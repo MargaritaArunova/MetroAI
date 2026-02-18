@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MetroAI</string>
+    <string name="report_defect">Сообщить о дефекте</string>
+    <string name="report_defect_hint">Опишите проблему кратко (например: рваное сиденье у окна)</string>
+    <string name="category_seat">Сиденье</string>
+    <string name="category_handrail">Поручень</string>
+    <string name="category_wall_door">Стена/дверь</string>
+    <string name="category_floor">Пол</string>
+    <string name="category_graffiti">Граффити</string>
+    <string name="category_glass">Стекло</string>
+    <string name="category_other">Другое</string>
+    <string name="send">Отправить</string>
+    <string name="saved_as_draft">Сохранено как черновик, отправится при появлении сети</string>
+    <string name="sent">Отправлено</string>
+</resources>
